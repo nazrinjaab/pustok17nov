@@ -1,0 +1,16 @@
+﻿using MVS.Lab.Models.Base;
+
+namespace MVS.Lab.Models
+{
+    public class Book:BaseEntity
+    {
+        public string Name { get; set; }
+        public decimal Price { get; set; }
+        public string SKU { get; set; }
+        public string Description { get; set; }
+        public string AuthorId { get; set; }
+        public int CategoryId { get; set; }
+        public Category Category { get; set; }
+        public List<BookImage> BookImages { get; set; }
+    }
+}
